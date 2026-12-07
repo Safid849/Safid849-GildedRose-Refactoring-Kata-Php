@@ -18,7 +18,8 @@ return static function (ECSConfig $ecsConfig): void {
     ]);
 
     $ecsConfig->skip([
-        // rules to skip
+        // Imposed by the kata: Item must not be modified, not even its line endings.
+        __DIR__ . '/src/Item.php',
     ]);
 
     // run and fix, one by one
